@@ -32,7 +32,7 @@ From the results document *COGNIPROBE Test Evaluation Results* (April 17, 2026),
 
 ## Interactive showcase
 
-Open [`site/index.html`](site/index.html) in a browser for the full interactive page: leaderboard with family/track/test/score filters, per-model detail with every test score and the judge's reasoning, per-track deep dives, and the browsable glossary.
+The interactive showcase page — leaderboard with family/track/test/score filters, per-model detail with every test score and the judge's reasoning, per-track deep dives, and the browsable glossary — is hosted separately from this repo (the single-file export is too large for this push method). The full dataset behind it is in `docs/` below, and the hosted page can be linked from here on request.
 
 ## Glossary
 
