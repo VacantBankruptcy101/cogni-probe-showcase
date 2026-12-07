@@ -1,3 +1,10 @@
+## Main Content Link
+
+- Evaluation Framework:
+https://v0-agi-evaluation-framework.vercel.app/
+
+______________________________________________________________
+
 # Cogni-Probe Showcase
 
 A recruiter-ready showcase for **Cogni-Probe**, Daniel Fowler's LLM cognitive evaluation suite: the benchmark, the full 33-model results, and the interactive showcase page — evidence first.
