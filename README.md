@@ -30,11 +30,13 @@ From the results document *COGNIPROBE Test Evaluation Results* (April 17, 2026),
 - **Scoring:** 0.0 / 0.5 / 1.0 per test. Grand total is out of 29.0, not 30.0, because Track 2 records 5 scored criteria, not 6 — so its ≥ 4.5 bar effectively means a perfect 5/5.
 - **One run per model per test**, scored by a judge. These are Cogni-Probe's recorded results, not a live re-run.
 
-## Results (text version)
+## Interactive showcase
 
-[`results.txt`](results.txt) is the full results page as plain text: headline findings, the 33-model leaderboard, per-track test means and pass counts, and per-model detail with every test score and pass/fail verdict. The judge's reasoning for each test is in `docs/cogniprobe-results.json`.
+The interactive showcase page — leaderboard with family/track/test/score filters, per-model detail with every test score and the judge's reasoning, per-track deep dives, and the browsable glossary — is hosted here:
 
-The interactive showcase page — leaderboard with family/track/test/score filters, per-model detail, per-track deep dives, and the browsable glossary — is hosted separately from this repo (the single-file export is too large for this push method).
+https://muse.ai/s/cogni-probe-agentic-4dbe78ef-gxi6xpxrxo4xwumi/mqqraUKbLVJIw-CwTqUzoc77EEnCPZqSYnQ8vBqlfmc
+
+[`results.txt`](results.txt) is the same results page as plain text: headline findings, the 33-model leaderboard, per-track test means and pass counts, and per-model detail with every test score and pass/fail verdict. The judge's reasoning for each test is in `docs/cogniprobe-results.json`.
 
 ## Glossary
 
