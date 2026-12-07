@@ -53,13 +53,7 @@ The glossary documents inference-time correction specs for the framework's known
 
 The source results PDF is hosted inside the showcase page's assets.
 
-## Links
+## Main Content Link
 
-- Evaluation app repo: https://github.com/VacantBankruptcy101/v0-agi-evaluation-framework
-- Kaggle benchmark: https://www.kaggle.com/benchmarks/vacantdaniel/cogni-probe (note: this link returned a 404 when last checked, December 5, 2026)
-
-## Honest scope notes
-
-- This repo contains **results and presentation**, not a live evaluation runner. The evaluation app is a front end; there is no backend, no API route, and no AWS code anywhere in this work.
-- Cogni-Probe is a **diagnostic benchmark**, not a certification of model capability.
-- Track 2 records only 5 of the 6 rubric criteria, so it is scored out of 5.0.
+- Evaluation Framework:
+https://v0-agi-evaluation-framework.vercel.app/
